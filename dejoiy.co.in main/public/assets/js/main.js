@@ -170,7 +170,8 @@
 
   function initRibbons() {
     var hero = document.querySelector('.phero');
-    if (!hero) return;
+    // Pages with a photo hero (cinema.css) skip the ribbons.
+    if (!hero || hero.classList.contains('has-photo')) return;
     var canvas = hero.querySelector('canvas');
     if (!canvas) {
       canvas = document.createElement('canvas');
