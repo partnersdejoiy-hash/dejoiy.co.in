@@ -190,6 +190,7 @@ html[data-motion="paused"] .w-joi-art img { animation-play-state: paused; }
   .cx-hero::before { background: linear-gradient(0deg, rgba(var(--scrim), .96) 0%, rgba(var(--scrim), .72) 55%, rgba(var(--scrim), .4) 100%); }
   .cx-proof ul { justify-content: flex-start; font-size: .85rem; }
   .motion-toggle { top: 5.4rem; min-height: 32px; font-size: .75rem; }
+  .cx-sticker { margin-top: 3.2rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
